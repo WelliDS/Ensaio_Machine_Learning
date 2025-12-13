@@ -1,5 +1,7 @@
 # Ensaio de Machine Learning
 
+![projeto_ensaio_ml](img/projeto_ensaio_ml.png) 
+
 ## Descrição
 
 A empresa Data Money acredita que a expertise no treinamento e ajuste
